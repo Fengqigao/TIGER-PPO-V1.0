@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiger-ppo"
+version = "1.0.0"
+description = "Research scheduler and local Kubernetes job-dispatch prototype"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+research = ["numpy>=1.24", "pandas>=2", "torch>=2.1"]
+
+[project.scripts]
+tiger-demo = "tiger_ppo.k8s_demo:main"
+tiger-console = "tiger_ppo.web_console:main"
+
+[tool.setuptools]
+packages = ["tiger_ppo", "scheduler_modules", "research"]
+py-modules = ["whole_job_gnn_rl"]
+
+[tool.setuptools.package-data]
+tiger_ppo = ["web/*.html", "web/*.css", "web/*.js"]
