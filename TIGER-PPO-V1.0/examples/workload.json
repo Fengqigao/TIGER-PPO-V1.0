@@ -1,0 +1,6 @@
+[
+  {"name": "resnet-demo", "slots": 2, "seconds": 20},
+  {"name": "unet-demo", "slots": 3, "seconds": 15},
+  {"name": "vgg-demo", "slots": 1, "seconds": 12},
+  {"name": "gnn-demo", "slots": 2, "seconds": 10}
+]
